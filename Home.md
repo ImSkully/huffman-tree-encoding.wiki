@@ -81,7 +81,7 @@ The process then repeats itself again until every character of the string is ite
   
 
 ### Case 2 - Decoding
-* **Input:** `<![endif]--> 01011100001001111101010100`
+* **Input:** `01011100001001111101010100`
 * **Expected Result:** `(string) TESTME`
 * **Result:** `(string) TESTME`
 
